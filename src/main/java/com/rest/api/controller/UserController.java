@@ -29,7 +29,8 @@ public class UserController {
   @GetMapping
   public List<User> getAllUsers() {
 
-    logger.info("Fetching all users - API request started");
+    logger.info("Fetching all users - API request started and request received");
+
 
     return userRepository.findAll();
   }
